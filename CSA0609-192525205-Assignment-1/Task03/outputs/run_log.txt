@@ -1,0 +1,41 @@
+{
+ "checks": {
+  "brute=n-1": true,
+  "binary=floor(log2 n)+popcount-1 (n<=100000)": true,
+  "best<=count<=worst": true,
+  "worst attained at 2^k-1": true,
+  "best attained at 2^k": true
+ },
+ "counts": {
+  "10": {
+   "brute": 9,
+   "binary_exact": 4,
+   "binary_worst_case": 6,
+   "binary_best_case": 3
+  },
+  "1000": {
+   "brute": 999,
+   "binary_exact": 14,
+   "binary_worst_case": 18,
+   "binary_best_case": 9
+  },
+  "100000": {
+   "brute": 99999,
+   "binary_exact": 21,
+   "binary_worst_case": 32,
+   "binary_best_case": 16
+  },
+  "1000000": {
+   "brute": 999999,
+   "binary_exact": 25,
+   "binary_worst_case": 38,
+   "binary_best_case": 19
+  }
+ },
+ "average_multiplications_for_k_bit_numbers": {
+  "4": 4.5,
+  "8": 10.5,
+  "12": 16.5,
+  "16": 22.5
+ }
+}

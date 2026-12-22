@@ -1,0 +1,33 @@
+{
+ "multiplications_per_request": {
+  "brute_average": 299.63327,
+  "binary_average": 10.753165,
+  "binary_worst_n_le_600": 16,
+  "table": 0
+ },
+ "multiplications_per_hour": {
+  "brute": 59926654,
+  "binary": 2150633,
+  "table_build_once": 599,
+  "table_requests": 0
+ },
+ "measured_seconds_for_one_hour_of_requests": {
+  "brute force": 1.2455284729999994,
+  "binary exponentiation": 0.09929927800000016,
+  "table (build + lookups)": 0.009292679000000525
+ },
+ "requests_per_second_needed": 55.55555555555556,
+ "break_even_requests": 55.70452978262679,
+ "requests_per_month_30_days": 144000000,
+ "table_build_seconds": 0.0005620799999999093,
+ "table_bytes": 4808,
+ "table_max_rel_err": {
+  "exact_then_rounded": 1.0569549091162595e-16,
+  "repeated_float_multiplication": 1.3289831587750067e-15,
+  "binary_exponentiation_per_n": 2.5478346936898085e-14
+ },
+ "skewed_demand_average_multiplications": {
+  "brute": 83.20891,
+  "binary": 6.932
+ }
+}

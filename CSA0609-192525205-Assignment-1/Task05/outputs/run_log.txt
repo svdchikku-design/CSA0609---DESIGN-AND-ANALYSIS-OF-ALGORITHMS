@@ -1,0 +1,107 @@
+{
+ "runs": {
+  "A brute force loop | n=10": {
+   "multiplications": 9,
+   "seconds": 1e-06,
+   "result": "1.051140e+00"
+  },
+  "A brute force loop | n=1000": {
+   "multiplications": 999,
+   "seconds": 2.6e-05,
+   "result": "1.465756e+02"
+  },
+  "A brute force loop | n=100000": {
+   "multiplications": 99999,
+   "seconds": 0.002863,
+   "result": "4.038087e+216"
+  },
+  "A brute force loop | n=1000000": {
+   "multiplications": 999999,
+   "seconds": 0.029011,
+   "result": "inf (float overflow)"
+  },
+  "B recursion, n-1 | n=10": {
+   "multiplications": 9,
+   "seconds": 1e-06,
+   "result": "1.051140e+00"
+  },
+  "B recursion, n-1 | n=1000": {
+   "multiplications": 999,
+   "seconds": 9.4e-05,
+   "result": "1.465756e+02"
+  },
+  "B recursion, n-1 | n=100000": {
+   "multiplications": null,
+   "seconds": null,
+   "result": "RecursionError (depth n)"
+  },
+  "B recursion, n-1 | n=1000000": {
+   "multiplications": null,
+   "seconds": null,
+   "result": "RecursionError (depth n)"
+  },
+  "C halving, two calls | n=10": {
+   "multiplications": 9,
+   "seconds": 1e-06,
+   "result": "1.051140e+00"
+  },
+  "C halving, two calls | n=1000": {
+   "multiplications": 999,
+   "seconds": 0.000108,
+   "result": "1.465756e+02"
+  },
+  "C halving, two calls | n=100000": {
+   "multiplications": 99999,
+   "seconds": 0.010754,
+   "result": "4.038087e+216"
+  },
+  "C halving, two calls | n=1000000": {
+   "multiplications": 999999,
+   "seconds": 0.108763,
+   "result": "inf (float overflow)"
+  },
+  "D halving, one call | n=10": {
+   "multiplications": 4,
+   "seconds": 1e-06,
+   "result": "1.051140e+00"
+  },
+  "D halving, one call | n=1000": {
+   "multiplications": 14,
+   "seconds": 1e-06,
+   "result": "1.465756e+02"
+  },
+  "D halving, one call | n=100000": {
+   "multiplications": 21,
+   "seconds": 1e-06,
+   "result": "4.038087e+216"
+  },
+  "D halving, one call | n=1000000": {
+   "multiplications": 25,
+   "seconds": 2e-06,
+   "result": "inf (float overflow)"
+  },
+  "E binary iterative | n=10": {
+   "multiplications": 4,
+   "seconds": 1e-06,
+   "result": "1.051140e+00"
+  },
+  "E binary iterative | n=1000": {
+   "multiplications": 14,
+   "seconds": 1e-06,
+   "result": "1.465756e+02"
+  },
+  "E binary iterative | n=100000": {
+   "multiplications": 21,
+   "seconds": 1e-06,
+   "result": "4.038087e+216"
+  },
+  "E binary iterative | n=1000000": {
+   "multiplications": 25,
+   "seconds": 1e-06,
+   "result": "inf (float overflow)"
+  }
+ },
+ "value_g_pow_n": {
+  "10": {
+   "exact": "1.051140e+0",
+   "float_binar

@@ -1,0 +1,157 @@
+{
+ "runs": {
+  "A brute force loop | n=10": {
+   "multiplications": 9,
+   "seconds": 1e-06,
+   "result": "1.051140e+00"
+  },
+  "A brute force loop | n=1000": {
+   "multiplications": 999,
+   "seconds": 2.6e-05,
+   "result": "1.465756e+02"
+  },
+  "A brute force loop | n=100000": {
+   "multiplications": 99999,
+   "seconds": 0.002863,
+   "result": "4.038087e+216"
+  },
+  "A brute force loop | n=1000000": {
+   "multiplications": 999999,
+   "seconds": 0.029011,
+   "result": "inf (float overflow)"
+  },
+  "B recursion, n-1 | n=10": {
+   "multiplications": 9,
+   "seconds": 1e-06,
+   "result": "1.051140e+00"
+  },
+  "B recursion, n-1 | n=1000": {
+   "multiplications": 999,
+   "seconds": 9.4e-05,
+   "result": "1.465756e+02"
+  },
+  "B recursion, n-1 | n=100000": {
+   "multiplications": null,
+   "seconds": null,
+   "result": "RecursionError (depth n)"
+  },
+  "B recursion, n-1 | n=1000000": {
+   "multiplications": null,
+   "seconds": null,
+   "result": "RecursionError (depth n)"
+  },
+  "C halving, two calls | n=10": {
+   "multiplications": 9,
+   "seconds": 1e-06,
+   "result": "1.051140e+00"
+  },
+  "C halving, two calls | n=1000": {
+   "multiplications": 999,
+   "seconds": 0.000108,
+   "result": "1.465756e+02"
+  },
+  "C halving, two calls | n=100000": {
+   "multiplications": 99999,
+   "seconds": 0.010754,
+   "result": "4.038087e+216"
+  },
+  "C halving, two calls | n=1000000": {
+   "multiplications": 999999,
+   "seconds": 0.108763,
+   "result": "inf (float overflow)"
+  },
+  "D halving, one call | n=10": {
+   "multiplications": 4,
+   "seconds": 1e-06,
+   "result": "1.051140e+00"
+  },
+  "D halving, one call | n=1000": {
+   "multiplications": 14,
+   "seconds": 1e-06,
+   "result": "1.465756e+02"
+  },
+  "D halving, one call | n=100000": {
+   "multiplications": 21,
+   "seconds": 1e-06,
+   "result": "4.038087e+216"
+  },
+  "D halving, one call | n=1000000": {
+   "multiplications": 25,
+   "seconds": 2e-06,
+   "result": "inf (float overflow)"
+  },
+  "E binary iterative | n=10": {
+   "multiplications": 4,
+   "seconds": 1e-06,
+   "result": "1.051140e+00"
+  },
+  "E binary iterative | n=1000": {
+   "multiplications": 14,
+   "seconds": 1e-06,
+   "result": "1.465756e+02"
+  },
+  "E binary iterative | n=100000": {
+   "multiplications": 21,
+   "seconds": 1e-06,
+   "result": "4.038087e+216"
+  },
+  "E binary iterative | n=1000000": {
+   "multiplications": 25,
+   "seconds": 1e-06,
+   "result": "inf (float overflow)"
+  }
+ },
+ "value_g_pow_n": {
+  "10": {
+   "exact": "1.051140e+0",
+   "float_binary": "1.051140e+00",
+   "log10_exact": 0.022
+  },
+  "1000": {
+   "exact": "1.465756e+2",
+   "float_binary": "1.465756e+02",
+   "log10_exact": 2.166
+  },
+  "100000": {
+   "exact": "4.038087e+216",
+   "float_binary": "4.038087e+216",
+   "log10_exact": 216.606
+  },
+  "1000000": {
+   "exact": "1.152807e+2166",
+   "float_binary": "inf",
+   "log10_exact": 2166.062
+  }
+ },
+ "relative_error": {
+  "10": {
+   "brute": 1.4380863271011474e-16,
+   "binary": 5.662919879863166e-16,
+   "python_pow": 6.74330449279862e-17
+  },
+  "100": {
+   "brute": 2.331246308086464e-16,
+   "binary": 3.5425284333424777e-15,
+   "python_pow": 3.656487377357673e-17
+  },
+  "1000": {
+   "brute": 1.3983358516051226e-15,
+   "binary": 1.206309687278493e-14,
+   "python_pow": 4.100263072769255e-17
+  },
+  "10000": {
+   "brute": 3.1131325413229144e-16,
+   "binary": 2.319086195398199e-13,
+   "python_pow": 3.230292730047944e-17
+  },
+  "100000": {
+   "brute": 1.673658959640171e-14,
+   "binary": 3.162029880785357e-12,
+   "python_pow": 5.5510476263574085e-17
+  }
+ },
+ "deposit_100000_n_1000": {
+  "brute": 14657562.561109196,
+  "binary": 14657562.56110904
+ }
+}

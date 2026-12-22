@@ -1,0 +1,19 @@
+{
+ "worst_relative_error_n_le_400": {
+  "A brute force loop": 7.970333307945609e-16,
+  "B recursion, n-1": 7.970333307945609e-16,
+  "C halving, two calls": 1.4144477120896773e-14,
+  "D halving, one call": 1.771656911236223e-14,
+  "E binary iterative": 1.771656911236223e-14
+ },
+ "exact_integer_check_g_equals_3": {
+  "A brute force loop": true,
+  "B recursion, n-1": true,
+  "C halving, two calls": true,
+  "D halving, one call": true,
+  "E binary iterative": true
+ },
+ "binary_loop_invariant_holds": true,
+ "table_exact_max_rel_err": 1.0569549091162595e-16,
+ "table_repeated_mult_max_rel_err": 1.3289831587750067e-15
+}

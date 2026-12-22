@@ -1,0 +1,60 @@
+{
+ "timing": {
+  "A brute force loop n=100": {
+   "multiplications": 99,
+   "seconds": 1.6860000000562536e-06,
+   "ns_per_multiplication": 17.0
+  },
+  "A brute force loop n=900": {
+   "multiplications": 899,
+   "seconds": 2.326399999996731e-05,
+   "ns_per_multiplication": 25.9
+  },
+  "B recursion, n-1 n=100": {
+   "multiplications": 99,
+   "seconds": 5.253000000093877e-06,
+   "ns_per_multiplication": 53.1
+  },
+  "B recursion, n-1 n=900": {
+   "multiplications": 899,
+   "seconds": 8.304500000000381e-05,
+   "ns_per_multiplication": 92.4
+  },
+  "C halving, two calls n=100": {
+   "multiplications": 99,
+   "seconds": 1.0520000000013852e-05,
+   "ns_per_multiplication": 106.3
+  },
+  "C halving, two calls n=900": {
+   "multiplications": 899,
+   "seconds": 9.682799999999325e-05,
+   "ns_per_multiplication": 107.7
+  },
+  "D halving, one call n=100": {
+   "multiplications": 8,
+   "seconds": 5.919999999104419e-07,
+   "ns_per_multiplication": 74.0
+  },
+  "D halving, one call n=900": {
+   "multiplications": 12,
+   "seconds": 8.149999999318425e-07,
+   "ns_per_multiplication": 67.9
+  },
+  "E binary iterative n=100": {
+   "multiplications": 8,
+   "seconds": 4.120000001162083e-07,
+   "ns_per_multiplication": 51.5
+  },
+  "E binary iterative n=900": {
+   "multiplications": 12,
+   "seconds": 4.839999998562661e-07,
+   "ns_per_multiplication": 40.3
+  }
+ },
+ "ns_per_multiplication_by_digits": {
+  "20": 73,
+  "200": 783,
+  "2000": 91410,
+  "20000": 2172701
+ }
+}
